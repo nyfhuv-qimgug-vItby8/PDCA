@@ -1,0 +1,19 @@
+{
+  "name": "TIME THIEF DETECTOR",
+  "short_name": "Time Thief",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "時間の使い方を観察し、予定外の時間のきっかけを発見するアプリ。",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
